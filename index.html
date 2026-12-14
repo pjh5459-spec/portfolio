@@ -26,9 +26,49 @@
     <main>
         <section id="hero">
             <h1>안녕하세요 ! 박종현입니다.</h1>
-            <p>데이터와 웹 기술을 연결하여 문제를 해결합니다</p>
+            <p>데이터와 웹 기술을 연결하여 문제를 해결합니다.</p>
             <a href="#projects">프로젝트 보기</a>
         </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/profile.jpg" alt="박종현 프로필 사진">
+            <p>안녕하세요! 경남 AI 올인원 과정을 통해 웹 개발과 AI기술을 배우고 있는 박종현입니다.</p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div id="projects-list"></div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="contact-form">
+                <div>
+                    <label for="name">이름</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="message">메시지</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>                 
+                </div>
+                <button type="submit">보내기</button>
+            </form>
+        </section>
     </main>
+    <footer>
+    <p>&copy; 2026 박종현. All rights reserved.</p>
+    <a href="https://github.com/pjh5459-spec" target="_blank">GitHub</a>
+  </footer>
 </body>
 </html>
