@@ -1,3 +1,5 @@
+html { scroll-behavior: smooth; }
+
 *{
  margin: 0;
  padding: 0;
@@ -21,7 +23,7 @@
 }
 
 body {
-    background-color: var(--bg0color);
+    background-color: var(--bg-color);
     color: var(--text-color);
     font-family: sans-serif;
     line-height: 1.6;
@@ -158,5 +160,5 @@ button:hover, .btn:hover {
     main, footer {
         max-width: 1100px;
     }
-    
 }
+
