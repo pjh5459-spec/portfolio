@@ -17,7 +17,7 @@ html {
     --font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-[data-theme="dark"] 
+[data-theme="dark"],
 .dark {
     --bg-color: #0f172a;
     --text-color: #f1f5f9;
@@ -50,7 +50,7 @@ main, footer {
 
 section {
     padding: 60px 0;
-    border-bottom: 1px solid var_(--border-color);
+    border-bottom: 1px solid var(--border-color);
 }
 
 header {
@@ -137,7 +137,7 @@ button:hover, .btn:hover {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    max-sidth: 500px;
+    max-width: 500px;
     margin-top: 20px;
 }
 
@@ -192,7 +192,7 @@ button:hover, .btn:hover {
     }
 }
 
-@media (mis-widht: 1024px) {
+@media (min-width: 1024px) {
     main, footer {
         max-width: 1100px;
     }
