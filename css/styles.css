@@ -51,6 +51,7 @@ main, footer {
 section {
     padding: 60px 0;
     border-bottom: 1px solid var_(--border-color);
+    scroll-margin-top: 70px;
 }
 
 header {
